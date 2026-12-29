@@ -7,6 +7,6 @@ I build multi-agent systems that help building teams manage energy, assets and m
 **[Matchday Huddle](https://www.matchdayhuddle.com)**<br>
 A live football app with an AI agent that pulls current scores, stats and news instead of relying on stale training data. Built and shipped end to end with LangGraph, FastAPI and Next.js.
 
-`Python` `LangGraph` `MCP` `RAG` `LangSmith` `PyTorch` `Docker` `GCP` `AWS`
+`Python` `LangGraph` `MCP` `RAG` `LangSmith` `Docker` `GCP` `AWS`
 
 Denver · [LinkedIn](https://www.linkedin.com/in/mtesfay)
