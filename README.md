@@ -1,11 +1,12 @@
-### Hi, I'm Mehari
+### Mehari Tesfay
 
-I'm a machine learning engineer in Denver. I work with customers to build and deploy AI agents, currently for smart buildings.
+**ML Engineer · Production AI agents**
 
-**Featured project: [Matchday Huddle](https://www.matchdayhuddle.com)**
+I build multi-agent systems that help building teams manage energy, assets and maintenance using live IoT data.
 
-A live football app with Statto, an AI assistant that looks up live data before it answers. Built with LangGraph, FastAPI and Next.js, with automated tests and CI.
+**[Matchday Huddle](https://www.matchdayhuddle.com)**<br>
+A live football app with an AI agent that pulls current scores, stats and news instead of relying on stale training data. Built and shipped end to end with LangGraph, FastAPI and Next.js.
 
-**What I work with:** Python, LangGraph, LangChain, MCP, RAG, LangSmith, PyTorch, Docker, GCP, AWS
+`Python` `LangGraph` `MCP` `RAG` `LangSmith` `PyTorch` `Docker` `GCP` `AWS`
 
-[LinkedIn](https://www.linkedin.com/in/mtesfay)
+Denver · [LinkedIn](https://www.linkedin.com/in/mtesfay)
